@@ -1,0 +1,123 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background: #ffffff;
+    color: #333333;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    text-align: center;
+    padding: 10px;
+}
+
+
+h1 {
+    margin: 5px 0 18px;
+    color: #db3d99fb;
+    font-family: "Trebuchet MS", cursive;
+    font-size: 30px;
+    font-style: italic;
+}
+
+h6 {
+    margin: 5px 0 18px;
+    color: #db3d99fb;
+    font-family: "Trebuchet MS", cursive;
+    font-style: italic;
+}
+
+main {
+    width: 96%;
+    margin: auto;
+}
+
+.media-section {
+    margin: 12px 0;
+    padding: 12px;
+    border: 2px solid #db3d99fb;
+    border-radius: 4px;
+    background: #fff;
+}
+
+.media-section h2 {
+    margin: 0 0 10px;
+    color: #555;
+    font-size: 15px;
+    font-weight: normal;
+}
+
+.photo-grid {
+    font-size: 0;
+}
+
+.photo-grid img {
+    width: 170px;
+    height: 140px;
+    margin: 0 8px 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    object-fit: cover;
+}
+
+.media-item {
+    margin: 10px 0 15px;
+}
+
+.media-item p,
+.video-item p {
+    margin: 0 0 5px;
+    font-size: 13px;
+}
+
+audio {
+    width: 330px;
+    max-width: 100%;
+}
+
+.video-grid {
+    font-size: 0;
+}
+
+.video-item {
+    width: 48%;
+    margin: 0 1% 18px 0;
+    vertical-align: top;
+    font-size: 13px;
+}
+
+video {
+    width: 100%;
+    max-width: 430px;
+    height: 240px;
+    background: #111;
+    border-radius: 3px;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 10px;
+    }
+
+    main {
+        width: 100%;
+    }
+
+    .photo-grid img {
+        width: 145px;
+        height: 120px;
+    }
+
+    .video-item {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    video {
+        height: auto;
+    }
+}
